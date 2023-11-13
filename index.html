@@ -2,7 +2,9 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet" />
     <title>cameronwehr</title>
     <link rel="stylesheet" type="text/css" href="style.css" />
   </head>
@@ -14,7 +16,8 @@
         <a class="nav-label" class="active" href="#home">Home</a>
         <a class="nav-label" href="#about">About</a>
         <a class="nav-label" href="#projects">Projects</a>
-        <a class="nav-label" href="#cv">CV</a>
+        <!-- change this to be a link to a separate page with CV -->
+        <a class="nav-label" href="#cv">Download CV</a>
       </nav>
     </header>
 
@@ -26,38 +29,91 @@
         <p>I love tacos</p>
         <!-- icons come from https://boxicons.com/?query=github -->
         <div class="social-media">
-          <a href="https://www.facebook.com/cameronjwehr/"><i class='bx bxl-facebook-circle'></i></a>
-          <a href="www.linkedin.com/in/cameronjwehr"><i class='bx bxl-linkedin' ></i></a>
-          <a href="https://github.com/cameronwehr"><i class='bx bxl-github' ></i></a>
+          <a href="https://www.facebook.com/cameronjwehr/"
+            ><i class="bx bxl-facebook-circle"></i
+          ></a>
+          <a href="www.linkedin.com/in/cameronjwehr"
+            ><i class="bx bxl-linkedin"></i
+          ></a>
+          <a href="https://github.com/cameronwehr"
+            ><i class="bx bxl-github"></i
+          ></a>
         </div>
         <a href="#" class="btn">Download CV</a>
       </div>
 
       <!-- this is optional if i want an image on homescreen -->
       <div class="home-img"></div>
-
-
     </section>
 
     <!-- about section -->
     <section class="about" id="about">
       <div class="about-img">
-        <img src="" alt="images.png" alt="this is an example">
+        <img src="" alt="images.png" alt="this is an example" />
       </div>
 
       <div class="about-content">
         <h2 class="heading">About <span>Cameron Wehr</span></h2>
         <h3>Data Analyst</h3>
-        <p>Description</p>
+        <p>
+          Born and raised in California, I have lived and worked in 4 different
+          countries on 3 different continents. In high school, I had the honor
+          to receive several fully-funded opportunities to learn and practice
+          youth leadership in South Africa and India. These experiences
+          propelled me to apply to international universities, where I
+          eventually received a full-ride scholarship to attend NYU Abu Dhabi in
+          the United Arab Emirates. There, alongside my studies, I devoted
+          myself to activism in climate change policy and LGBTQ+ rights. I
+          graduated cum laude with a Bachelor's in Social Research and Public
+          Policy with a minor in Computer Science, infusing qualitative analysis
+          with quantitative methods. These international experiences have
+          equipped me with valuable insights in discovering issues, analyzing
+          root causes, devising potential solutions, and effecting social change
+          for a more equitable future. I hope to use my technical background and
+          human-oriented approach to drive greater social impact, especially for
+          the climate change policy and LGBTQ+ rights.
+        </p>
         <a href="#" class="btn">Read More</a>
       </div>
     </section>
 
+    <!-- projects section -->
+    <!-- though not the best option, for now, any addition of new projects should create new block -->
     <section class="projects" id="projects">
-      <div class="projects" id="projects">
-        
+      <h2 class="heading">Recent Projects</h2>
+
+      <div class="projects-container" id="projects">
+        <div class="projects-box data-analysis">
+          <i class="bx bx-line-chart"></i>
+          <!-- if want to add another image -->
+          <!-- <img src="" alt=""> -->
+          <div class="projects-layer">
+            <h3 class="data-analysis">Project 1</h3>
+            <p>General Description</p>
+            <a href="#" class="btn"
+              >Read More <i class="bx bx-link-external"></i
+            ></a>
+          </div>
+        </div>
+
+        <div class="projects-box data-science">
+          <i class="bx bx-network-chart"></i>
+          <h3 class="data-science">Project 2</h3>
+          <p>General Description</p>
+          <a href="#" class="btn"
+            >Read More <i class="bx bx-link-external"></i
+          ></a>
+        </div>
+
+        <div class="projects-box data-visualization">
+          <i class="bx bx-pie-chart-alt-2"></i>
+          <h3 class="data-visualization">Project 3</h3>
+          <p>General Description</p>
+          <a href="#" class="btn"
+            >Read More <i class="bx bx-link-external"></i
+          ></a>
+        </div>
       </div>
     </section>
-
   </body>
 </html>
