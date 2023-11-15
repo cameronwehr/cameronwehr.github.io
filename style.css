@@ -215,6 +215,25 @@ span {
     padding: 0 4rem;
 }
 
-.projects-layer h4 {
-    
+.projects-box i {
+    font-size: 7rem;
+    color: var(--main-color);
+}
+
+.projects-box h4 {
+    font-size: 3rem;
+}
+
+.projects-box p {
+    font-size: 1.6rem;
+    margin: 1rem 0 3rem;
+}
+
+.projects-box .bx-link-external {
+    font-size: 1.6rem;
+    color: var(--second-bg-color);
+}
+
+.projects-box img {
+    width: 100%;
 }
