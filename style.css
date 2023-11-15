@@ -181,44 +181,24 @@ span {
 }
 
 .projects-container {
-    display: flex;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     align-items: center;
     flex-wrap: wrap;
-    gap: 2rem;
+    gap: 2.5rem;
 }
 
 .projects-container .projects-box {
-    flex: 1 1 30rem;
-    background-color: var(--second-bg-color);
-    padding: 3rem 2rem 4rem;
+    position: relative;
     border-radius: 2rem;
-    text-align: center;
-    border: .2rem solid var(--bg-color);
+    box-shadow: 0 0 1rem var(--bg-color);
+    overflow: hidden;
+    display: flex;
 }
 
-.projects-box i {
-    font-size: 7rem;
-    color: var(--main-color);
-}
-
-.projects-box h3 {
-    font-size: 3rem;
-}
-
-.projects-box p {
-    font-size: 1.6rem;
-    margin: 1rem 0 3rem;
-}
-
-.projects-box .bx-link-external {
-    font-size: 1.6rem;
-    color: var(--second-bg-color);
-}
-
-.projects-box img {
+/* .projects-box img {
     width: 100%;
-}
+} */
 
 .projects-box .projects-layer {
     position: absolute;
@@ -231,5 +211,10 @@ span {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    text-align: center;
+    padding: 0 4rem;
+}
+
+.projects-layer h4 {
     
 }
