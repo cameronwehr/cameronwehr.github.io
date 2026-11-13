@@ -1,0 +1,139 @@
+{
+  "name": "Cameron Wehr",
+  "tagline": "I use data science and policy research to ask how people, language, and social categories shape and are shaped by technology.",
+  "about": [
+    "I'm a data professional moving into tech policy research. I'm completing a Master of Information and Data Science at UC Berkeley, where I study NLP, machine learning at scale, and the human values embedded in data systems.",
+    "In my day job, I work as an analytics engineer for a healthtech startup, building data models and dashboards to minimize health insurance waste, fraud, and abuse. I previously worked in tech consulting at Accenture.",
+    "My policy foundation comes from a B.A. in Social Research and Public Policy at NYU Abu Dhabi, where my capstone on trans policies and anti-trans hate crime won the Social Science Capstone Award for Excellence.",
+    "I've since carried that interest into my technical grad work: a bias benchmark for Brazilian Portuguese language models, a privacy policy brief on DHS data practices, and ongoing research on why people trust AI answers even when they're wrong.",
+    "I'm drawn to questions where technology and social categories meet, and I want to bring technical depth to the policy conversations about them. I work in English, Spanish, and Portuguese, and I am competent in French and Arabic."
+  ],
+  "focus": [
+    "Bias in language technologies",
+    "Trust in AI-generated answers",
+    "Privacy and government data use",
+    "Policy effects on marginalized groups"
+  ],
+  "cv": "assets/Cameron_Wehr_CV_Nov2026.pdf",
+  "substack": { "url": "https://substack.com/@cameronjwehr", "text": "Essays on tech, social categories, and policy are coming soon." },
+  "projects": [
+    {
+      "title": "Predicting flight delays at scale",
+      "year": "2026",
+      "type": "MIDS, Machine Learning @ Scale",
+      "summary": "Built models to predict U.S. flight departure delays in minutes two hours before takeoff, using only information available at that cutoff. Trained on about 24 million flights from 2015 to 2018 and tested on about 7.3 million flights from 2019. The 57 features covered schedule, calendar, weather, and airport network structure. A lasso baseline was compared against a feed-forward neural network, a random forest, and XGBoost.",
+      "finding": "XGBoost performed best, cutting typical error (MAE) by 15.2% versus the baseline, which the team valued at over $300 per flight in planning value.",
+      "tags": ["ML @ Scale", "Predictive Modeling", "Data Engineering", "Databricks"],
+      "links": [{"label": "Report Website", "url": "assets/mids_261_deliverable_3_team_1_1.html"}, { "label": "GitHub", "url": "https://github.com/cameronwehr/w261_final_project_airlines" }, {"label": "Final Presentation", "url": "assets/mids_261_final_project.pdf"}]
+    },
+    {
+      "title": "BrBBQ: Bias Benchmark for Question Answering in the Brazilian Context",
+      "year": "2026",
+      "type": "MIDS, Natural Language Processing",
+      "summary": "While large language models (LLMs) have shown strong performance across NLP tasks, they continue to reproduce social biases, often evaluated using U.S.-centric benchmarks. This paper introduces BrBBQ, a Portuguese-language adaptation of Bias Benchmark for Question Answer (BBQ) for the Brazilian cultural context. I evaluate bias in Llama 3 across pre-trained and instruction-tuned models, as well as several prompt-based interventions.",
+      "finding": "Results show that instruction tuning significantly reduces bias, while prompt engineering yields inconsistent effects. These findings highlight the importance of culturally grounded benchmarks and suggest that prompt-based approaches alone are insufficient for reliable bias mitigation.",
+      "tags": ["NLP", "ML", "Algorithmic fairness"],
+      "links": [{ "label": "GitHub", "url": "https://github.com/cameronwehr/BrBBQ" }, {"label": "Final Presentation", "url": "assets/mids_266_final_presentation.pdf"},  {"label": "Final Paper", "url": "assets/mids_266_final_paper.pdf"}]
+    },
+    {
+      "title": "DHS buys surveillance it can't legally conduct",
+      "year": "2026",
+      "type": "MIDS, Behind the Data: Humans and Values",
+      "summary": "Co-authored a policy analysis of how DHS and ICE use purchased location data, facial recognition, and aggregated databases, including against U.S. citizens. We evaluated these practices against Fourth Amendment case law (Carpenter v. United States), privacy frameworks (Nissenbaum, Solove, and the Fair Information Practice Principles), and the weakness of notice-and-consent. We also examined re-identification, bias, and accountability gaps, and proposed reforms in three areas: statutory, data governance, and technical.",
+      "finding": "Buying data from brokers sidesteps Carpenter in form but conflicts with its reasoning, so we recommend a warrant requirement for bulk data purchases and independent audits of these systems.",
+      "tags": ["Policy", "Privacy", "AI governance"],
+      "links": [{ "label": "Policy Paper Write-up", "url": "assets/mids_231_dhs_final_paper.pdf" }]
+    },
+    {
+      "title": "Identifying fake news: traditional ML vs. deep learning",
+      "year": "2025",
+      "type": "MIDS, Applied Machine Learning",
+      "summary": "Compared three ways of classifying news articles as real or fake on the ISOT dataset of about 45,000 articles: logistic regression, a random forest, and a convolutional neural network. I wrote the EDA and helped tune hyperparameters. The project looked beyond accuracy at why models go wrong, including data leakage from outlet-specific phrases and the limits of a dataset drawn mostly from 2016 and 2017.",
+      "finding": "The random forest (0.95 AUC) was chosen over a CNN with a near-perfect 0.998 AUC because the CNN's score suggested the model was picking up shortcuts, like outlet bylines, not real signals of misinformation.",
+      "tags": ["NLP", "ML", "Misinformation"],
+      "links": [{ "label": "Final Paper", "url": "assets/mids_207_final_paper.pdf" }, { "label": "Final Presentation", "url": "assets/mids_207_final_presentaton.pdf" }, { "label": "GitHub", "url": "https://github.com/jeevan-maddila/DS_207_Final_Project" }]
+    },
+    {
+      "title": "Second-Guessing Yourself: Measuring the Influence of AI vs Crowd Advice on Decision Making under Uncertainty",
+      "year": "In progress",
+      "type": "MIDS, Experiments and Causal Inference",
+      "summary": "",
+      "finding": "",
+      "tags": ["Human-AI Interaction", "Behavioral Research"],
+      "links": []
+    },
+    {
+      "title": "Gender Expression and Repression: Trans Policies and Transgender Hate Crime",
+      "year": "2023",
+      "type": "NYU Abu Dhabi Undergraduate Capstone Thesis, Social Science Capstone Award for Excellence",
+      "summary": "Studied how five state policies relate to reported transgender hate crimes: hate crime laws, LGBTQ curricular laws, employment and public accommodations nondiscrimination laws, and driver's license gender marker laws. I built a panel of all 50 states from 2013 to 2020 using FBI hate crime data. I estimated a fixed-effects regression with policy leads and lags, tested against alternative models, and discussed how reporting practices shape the data.",
+      "finding": "Laws requiring LGBTQ curricula were linked to more reported transgender hate crimes a year before adoption, while public accommodations protections were linked to fewer a year after, so policies should be evaluated one at a time.",
+      "tags": ["Policy", "Causal Inference", "Hate Crimes", "Panel Econometrics"],
+      "links": [{ "label": "Final Paper", "url": "assets/nyuad_capstone_paper.pdf" }, { "label": "Final Presentation", "url": "assets/nyuad_capstone_presentation.pdf" }]
+    }
+  ],
+  "writing": [
+    { "title": "Sample memo title", "year": "2025", "summary": "One-line description of the memo or brief.", "url": "assets/memo.pdf" }
+  ],
+  "experience": [
+    { 
+      "role": "Analytics Engineer",
+      "org": "Synapse Health",
+      "dates": "June 2025 - present",
+      "bullets": [
+        "Developed, modeled, and 50+ dbt data models to enable business stakeholders self-serve access to investigate pain points in the Durable Medical Equipment industry, cutting ad hoc data requests by 45%",
+        "Engineered 5 enterprise dashboards in Sigma Computing dashboards to surface member insurance eligibility and claim payment misalignment, enabling teams to identify waste, fraud, and abuse",
+        "Maintain Snowflake and Sigma model optimization through routine stress-testing"
+      ]
+    },
+    { 
+      "role": "Tech Architecture Analyst",
+      "org": "Accenture",
+      "dates": "Apr 2024 - June 2025",
+      "bullets": [
+        "Applied CIA information security framework to 16+ data/code/cloud assets by assessing data architecture, code vulnerabilities, and usage logs using python & SQL, which led to asset assessment algorithm improvements",
+        "Led 6 two-hour data visualization workshops in python & Power BI with 8 client data analysts to teach dashboard creation, EDA, and data viz best practices, resulting in 3 production-level marketing dashboards",
+        "Presented data strategy deliverables in 15+ client meetings, 6 of which included the client CEO and other client senior leadership, which contributed to an additional $65K Change Request in the first 4 weeks",
+        "Recommended 30+ actionable improvements to data quality & collection and 12 marketing strategy insights to resolve client pain points by conducting data analysis on 10 client datasets using python, Power BI, and Excel",
+        "Developed 3 Looker Studio dashboards using various KPI metrics frameworks to track Google Analytics"
+      ]
+    },
+    { 
+      "role": "Master's candidate in Data Science",
+      "org": "UC Berkeley School of Information",
+      "dates": "May 2025 - April 2027",
+      "summary": "Relevant Courses:",
+      "bullets": [
+        "Natural Language Processing", 
+        "Behind the Data: Humans and Values", 
+        "Machine Learning @ Scale", 
+        "Applied Machine Learning", 
+        "Experiments and Causal Inference"
+      ]
+    },
+    { 
+      "role": "B.A., Social Research & Public Policy, Minor in Computer Science", 
+      "org": "New York University Abu Dhabi", 
+      "dates": "Aug 2018 - May 2023",       
+      "summary": "Relevant Courses:",
+      "bullets": [
+        "Quantitative Data Analysis",
+        "Technology and Economic Development",
+        "Queer Cultures and Democracy",
+        "Data Structures",
+        "Algorithms"
+      ]
+    }
+  ],
+  "skills": {
+    "Technical": ["SQL", "dbt", "Snowflake", "Python", "R", "NLP", "Machine Learning", "Power BI", "Tableau", "Causal inference"],
+    "Policy and research": ["Policy analysis", "Quantitative Methods", "Memo writing"],
+    "Tools": ["pandas", "scikit-learn", "PyTorch", "AWS", "Git"],
+    "Languages": ["English (Native)", "Spanish (C2 - Fluent)", "Portuguese (C2 - Fluent)", "French (C1 - Highly Competent)", "Arabic, Levantine (B2 - Competent)", "Russian (A2 - Upper Beginner)"]
+  },
+  "links": [
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/cameronjwehr" },
+    { "label": "GitHub", "url": "https://github.com/cameronwehr" },
+    { "label": "Email", "url": "mailto:cameronjwehr@gmail.com" }
+  ]
+}
