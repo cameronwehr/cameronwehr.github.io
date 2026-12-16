@@ -54,13 +54,13 @@
       "links": [{ "label": "Final Paper", "url": "assets/mids_207_final_paper.pdf" }, { "label": "Final Presentation", "url": "assets/mids_207_final_presentaton.pdf" }, { "label": "GitHub", "url": "https://github.com/jeevan-maddila/DS_207_Final_Project" }]
     },
     {
-      "title": "Second-Guessing Yourself: Measuring the Influence of AI vs Crowd Advice on Decision Making under Uncertainty",
-      "year": "In progress",
+      "title": "Source Attribution & Advice Adoption Under Uncertainty",
+      "year": "2026",
       "type": "MIDS, Experiments and Causal Inference",
-      "summary": "",
-      "finding": "",
+      "summary": "When it comes to taking advice under uncertainty, does the source of the advice matter? Furthermore, does attributing the advice to AI rather than a crowd increase its adoption? We conducted a three-arm randomized survey experiment in which participants answered 20 trivia questions and reported their confidence before and after receiving a suggested answer. Suggested answers were identical across groups, but were either attributed to AI, to other quiz-takers (crowd), or presented without a source (control). Of 164 randomized participants, 122 were included in the analytical sample. The primary outcome was advice adoption, defined as the proportion of initially disagreeing responses that were revised to match the suggested answer. Secondary outcomes included confidence change and final accuracy.",
+      "finding": "The crowd label, not the AI label, changed behavior. Participants followed hints 64.0% of the time with no source, 60.5% when attributed to AI, and just 44.4% when attributed to a crowd. Crowd attribution cut adoption by 19.7 percentage points relative to no attribution (p = 0.008) and by 16.1 points relative to AI (p = 0.030), while AI attribution was statistically indistinguishable from no label. Confidence rose more under AI than crowd attribution, yet final accuracy was the same across conditions: the crowd label made people more skeptical of good and bad hints alike. In short, we found no evidence of algorithmic appreciation, but clear evidence of crowd aversion. With a small convenience sample, these results should be interpreted cautiously and may not generalize.",
       "tags": ["Human-AI Interaction", "Behavioral Research"],
-      "links": []
+      "links": [{ "label": "Final Paper", "url": "assets/mids_241_final_paper.pdf" }, { "label": "Final Presentation", "url": "assets/mids_241_final_presentation.pdf" }]
     },
     {
       "title": "Gender Expression and Repression: Trans Policies and Transgender Hate Crime",
